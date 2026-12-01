@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Paulo Henrique · Recife, PE · @paupebris" src="https://capsule-render.vercel.app/api?type=waving&amp;height=195&amp;color=0:241238,50:67359C,100:C55299&amp;text=Paulo%20Henrique&amp;fontColor=FFFFFF&amp;fontSize=44&amp;fontAlignY=40&amp;desc=Recife%2C%20PE%20%E2%9C%A6%20%40paupebris&amp;descSize=16&amp;descAlignY=60" />
+  <img width="100%" alt="Paulo Henrique · Recife, PE · @paupebris" src="https://raw.githubusercontent.com/paupebris/paupebris/main/banner-recife.jpg" />
 </p>
 
 ## ✦ Sobre mim
