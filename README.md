@@ -4,7 +4,8 @@
 
 ## ✦ Sobre mim
 
-Sou estudante de TI na UNIT pelo Embarque Digital. Gosto de automatizar tarefas e descobrir como sistemas conversam entre si. No CityVision AI, criei um orquestrador no n8n que encaminha perguntas a agentes de IA para discutir soluções de urbanismo.
+Oi! Sou o Paulo, estudante de TI na UNIT pelo Embarque Digital. Por aqui, compartilho projetos da faculdade e algumas coisas que faço para praticar programação.
+
 
 ## ✦ Tecnologias que estou explorando
 
